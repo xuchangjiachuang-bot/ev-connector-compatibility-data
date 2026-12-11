@@ -1,0 +1,79 @@
+[
+  {
+    "make": "Nissan",
+    "model": "LEAF (ZE0 / ZE1)",
+    "regions": [
+      "Global",
+      "Europe",
+      "North America",
+      "Japan",
+      "Oceania"
+    ],
+    "notes": "Primary global CHAdeMO passenger fleet; supports V2G/V2H on compatible models."
+  },
+  {
+    "make": "Nissan",
+    "model": "e-NV200",
+    "regions": [
+      "Europe",
+      "Japan",
+      "Oceania"
+    ],
+    "notes": "Commercial light delivery van widely operated in urban fleets."
+  },
+  {
+    "make": "Mitsubishi",
+    "model": "Outlander PHEV (selected markets)",
+    "regions": [
+      "Europe",
+      "North America",
+      "Japan",
+      "Oceania"
+    ],
+    "notes": "Verify market-specific trim; many generations include CHAdeMO DC inlet."
+  },
+  {
+    "make": "Mitsubishi",
+    "model": "i-MiEV / Minicab MiEV",
+    "regions": [
+      "Japan",
+      "Europe",
+      "Oceania"
+    ],
+    "notes": "Legacy urban EV & micro-van fleets."
+  },
+  {
+    "make": "Lexus",
+    "model": "UX 300e (early MY)",
+    "regions": [
+      "Europe",
+      "Japan"
+    ],
+    "notes": "Early production units shipped with CHAdeMO DC port."
+  },
+  {
+    "make": "Kia",
+    "model": "Soul EV (1st Gen, 2014-2019)",
+    "regions": [
+      "Europe",
+      "North America"
+    ],
+    "notes": "First-generation model uses CHAdeMO; second-generation switched to CCS."
+  },
+  {
+    "make": "Citroen / Peugeot",
+    "model": "C-Zero / iOn",
+    "regions": [
+      "Europe"
+    ],
+    "notes": "Shared platform with i-MiEV using CHAdeMO DC fast charging."
+  },
+  {
+    "make": "Toyota",
+    "model": "bZ4X / Japanese domestic EVs",
+    "regions": [
+      "Japan"
+    ],
+    "notes": "Japanese domestic market units use CHAdeMO; EU/NA models use CCS2/CCS1/NACS."
+  }
+]

@@ -1,0 +1,104 @@
+[
+  {
+    "id": "ccs2",
+    "name": "CCS2 (Combo 2)",
+    "standard": "IEC 62196-3",
+    "current_type": "DC",
+    "communication": "PLC (ISO 15118 / DIN 70121)",
+    "typical_voltage_v": "200-1000V DC",
+    "primary_regions": [
+      "Europe",
+      "UK",
+      "Australia",
+      "New Zealand",
+      "Middle East",
+      "South America"
+    ],
+    "reference_url": "https://www.evbbc.com/en/guides/connector-comparison/"
+  },
+  {
+    "id": "ccs1",
+    "name": "CCS1 (Combo 1)",
+    "standard": "SAE J1772 / IEC 62196-3",
+    "current_type": "DC",
+    "communication": "PLC (ISO 15118 / DIN 70121)",
+    "typical_voltage_v": "200-1000V DC",
+    "primary_regions": [
+      "North America",
+      "South Korea",
+      "Taiwan"
+    ],
+    "reference_url": "https://www.evbbc.com/en/guides/connector-comparison/"
+  },
+  {
+    "id": "nacs",
+    "name": "NACS (SAE J3400)",
+    "standard": "SAE J3400",
+    "current_type": "AC/DC",
+    "communication": "PLC (ISO 15118 / DIN 70121)",
+    "typical_voltage_v": "200-1000V DC / 120-277V AC",
+    "primary_regions": [
+      "North America"
+    ],
+    "reference_url": "https://www.evbbc.com/en/guides/connector-comparison/"
+  },
+  {
+    "id": "chademo",
+    "name": "CHAdeMO",
+    "standard": "IEC 62196-3 (AA)",
+    "current_type": "DC",
+    "communication": "CAN bus",
+    "typical_voltage_v": "150-500V DC (up to 1000V on CHAdeMO 2.0/3.0)",
+    "primary_regions": [
+      "Japan",
+      "Europe (legacy fleet)",
+      "North America (legacy fleet)",
+      "Oceania (JDM imports)"
+    ],
+    "reference_url": "https://www.evbbc.com/en/guides/chademo-vehicle-compatibility/"
+  },
+  {
+    "id": "gbt_dc",
+    "name": "GB/T DC",
+    "standard": "GB/T 20234.3",
+    "current_type": "DC",
+    "communication": "CAN bus (GB/T 27930)",
+    "typical_voltage_v": "200-1000V DC",
+    "primary_regions": [
+      "China",
+      "Central Asia",
+      "Export EV fleets (Middle East, Africa, CIS, Latin America)"
+    ],
+    "reference_url": "https://www.evbbc.com/en/guides/connector-comparison/"
+  },
+  {
+    "id": "type2",
+    "name": "Type 2 (Mennekes)",
+    "standard": "IEC 62196-2",
+    "current_type": "AC",
+    "communication": "PWM Control Pilot (IEC 61851)",
+    "typical_voltage_v": "230V 1-phase / 400V 3-phase AC",
+    "primary_regions": [
+      "Europe",
+      "UK",
+      "Australia",
+      "Middle East",
+      "Africa"
+    ],
+    "reference_url": "https://www.evbbc.com/en/guides/connector-comparison/"
+  },
+  {
+    "id": "type1",
+    "name": "Type 1 (SAE J1772)",
+    "standard": "SAE J1772",
+    "current_type": "AC",
+    "communication": "PWM Control Pilot (SAE J1772)",
+    "typical_voltage_v": "120-240V 1-phase AC",
+    "primary_regions": [
+      "North America",
+      "Japan",
+      "South Korea"
+    ],
+    "reference_url": "https://www.evbbc.com/en/guides/connector-comparison/"
+  }
+]
